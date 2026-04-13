@@ -14,7 +14,11 @@
       "js": ["content.js"]
     },
     {
-      "matches": ["https://ais-dev-gd353kaquep55oqmvxcqhd-29163656364.asia-southeast1.run.app/*", "http://localhost:3000/*"],
+      "matches": [
+        "https://ais-dev-gd353kaquep55oqmvxcqhd-29163656364.asia-southeast1.run.app/*", 
+        "http://localhost:3000/*",
+        "https://*.vercel.app/*"
+      ],
       "js": ["bridge.js"]
     }
   ]
