@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "Client Finder Pro",
+  "version": "1.0",
+  "description": "B2B Lead Generation tool for Google Maps",
+  "permissions": ["storage", "activeTab", "scripting", "tabs"],
+  "host_permissions": ["https://www.google.com/maps/*"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://www.google.com/maps/*"],
+      "js": ["content.js"]
+    },
+    {
+      "matches": ["https://ais-dev-gd353kaquep55oqmvxcqhd-29163656364.asia-southeast1.run.app/*", "http://localhost:3000/*"],
+      "js": ["bridge.js"]
+    }
+  ]
+}

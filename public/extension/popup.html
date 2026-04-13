@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Client Finder Pro</title>
+    <style>
+        body { 
+            width: 450px; 
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: #f8fafc;
+            margin: 0;
+            padding: 20px;
+        }
+        .header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px; }
+        .title { color: #4f46e5; font-size: 18px; font-weight: bold; margin: 0; }
+        .card { background: white; border-radius: 12px; padding: 15px; box-shadow: 0 1px 3px rgba(0,0,0,0.1); border: 1px solid #e2e8f0; margin-bottom: 15px; }
+        .btn { 
+            width: 100%; 
+            padding: 12px; 
+            border-radius: 8px; 
+            border: none; 
+            font-weight: bold; 
+            cursor: pointer; 
+            transition: all 0.2s;
+            margin-bottom: 10px;
+        }
+        .btn-primary { background-color: #4f46e5; color: white; }
+        .btn-primary:hover { background-color: #4338ca; }
+        .btn-success { background-color: #10b981; color: white; }
+        .table-container { max-height: 200px; overflow-y: auto; margin-top: 10px; }
+        table { width: 100%; border-collapse: collapse; font-size: 12px; }
+        th { text-align: left; color: #64748b; padding: 8px; border-bottom: 1px solid #e2e8f0; }
+        td { padding: 8px; border-bottom: 1px solid #f1f5f9; }
+        .badge { padding: 2px 6px; border-radius: 4px; font-size: 10px; font-weight: bold; }
+        .badge-red { background: #fee2e2; color: #ef4444; }
+        .badge-yellow { background: #fef3c7; color: #d97706; }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1 class="title">Client Finder Pro</h1>
+        <span id="leadCount" style="font-size: 12px; color: #64748b;">0 Leads</span>
+    </div>
+
+    <div class="card">
+        <button id="startScrape" class="btn btn-primary">1. Ambil Data dari Maps</button>
+        <button id="syncDashboard" class="btn btn-success">2. Kirim ke Dashboard Utama</button>
+    </div>
+
+    <div class="card">
+        <div style="font-weight: bold; font-size: 14px; margin-bottom: 10px;">Data Terdeteksi:</div>
+        <div class="table-container">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Bisnis</th>
+                        <th>Rating</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+                <tbody id="leadsBody">
+                    <!-- Data akan muncul di sini -->
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <script src="popup.js"></script>
+</body>
+</html>
